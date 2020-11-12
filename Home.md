@@ -4,7 +4,8 @@ Welcome to the api-signatures wiki!
 
 == Java ==
 
-`package zippiesignatures;
+`
+package zippiesignatures;
 
 import java.io.UnsupportedEncodingException;
 import java.security.InvalidAlgorithmParameterException;
